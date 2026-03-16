@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+client/node_modules/
+
+# Build output
+dist/
+client/dist/
+
+# Runtime data / logs
+logs.ndjson
+*.ndjson
+
+# Auth / secrets (keep users.json out of version control)
+users.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Vite cache
+.vite/
+client/.vite/
